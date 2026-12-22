@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Counts how many times you scroll in other apps, per app, per day. It cannot read screen content, and counts stay on this phone.</string>
+</resources>
